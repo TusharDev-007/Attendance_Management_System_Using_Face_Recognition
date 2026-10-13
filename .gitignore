@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+instance/attendance.db
+dataset/
+trained_model.pkl
+static/uploads/
